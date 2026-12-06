@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WALLPAD STUDIO | 서울·경기 아파트 월패드·비디오폰 정밀 교체</title>
+  <meta name="description" content="서울·경기 전 지역 아파트·빌라 비디오폰, 월패드, 인터폰, 도어락 문열림 연동 전문. 배선 규격 진단부터 깔끔한 마감까지 정찰제 시공." />
+  <meta name="keywords" content="월패드교체, 비디오폰설치, 인터폰교체, 코맥스비디오폰, 코콤비디오폰, 삼성월패드, 현대월패드, 도어락연동, 서울경기월패드" />
+  <link rel="canonical" href="https://organiccej.github.io/wallpad/" />
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "서울 경기 월패드 (WALLPAD STUDIO)",
+    "telephone": "010-8145-5425",
+    "areaServed": ["서울특별시", "경기도", "인천광역시"],
+    "priceRange": "₩₩",
+    "url": "https://organiccej.github.io/wallpad/"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-sub: #f7f7f5;
+      --text: #111111;
+      --text-muted: #666666;
+      --border: #e5e5e5;
+      --accent: #111111;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      letter-spacing: -0.02em;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; width: 100%; height: auto; background: #efefef; }
+
+    /* Top Notice Bar (Sizeof Style) */
+    .top-bar {
+      background: #111111;
+      color: #ffffff;
+      font-size: 12px;
+      text-align: center;
+      padding: 9px 16px;
+      letter-spacing: 0;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand-logo {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-logo span {
+      font-size: 11px;
+      font-weight: 400;
+      color: var(--text-muted);
+      letter-spacing: -0.01em;
+    }
+    nav { display: flex; gap: 28px; font-size: 13px; font-weight: 500; }
+    nav a:hover { opacity: 0.6; }
+    .nav-cta {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border: 1px solid var(--text);
+      transition: all 0.2s;
+    }
+    .nav-cta:hover { background: var(--text); color: #fff; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      width: 100%;
+      min-height: 76vh;
+      display: flex;
+      align-items: flex-end;
+      background: #1c1c1c;
+      color: #ffffff;
+      overflow: hidden;
+    }
+    .hero img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.62;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1320px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 72px 24px;
+    }
+    .hero-en {
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      opacity: 0.85;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 4.2vw, 48px);
+      font-weight: 600;
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      font-size: 15px;
+      opacity: 0.9;
+      max-width: 520px;
+      margin-bottom: 28px;
+    }
+    .btn-group { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn-white {
+      background: #ffffff;
+      color: #111111;
+      padding: 13px 26px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .btn-outline-white {
+      border: 1px solid rgba(255,255,255,0.7);
+      color: #ffffff;
+      padding: 13px 26px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    /* Section Common */
+    section { padding: 88px 24px; max-width: 1320px; margin: 0 auto; }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 36px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+    }
+    .sec-title-en { font-size: 12px; letter-spacing: 0.1em; color: var(--text-muted); text-transform: uppercase; }
+    .sec-title { font-size: 24px; font-weight: 600; margin-top: 4px; }
+    .view-all { font-size: 12px; font-weight: 600; letter-spacing: 0.05em; border-bottom: 1px solid var(--text); padding-bottom: 2px; }
+
+    /* Grid (Sizeof Best Seller Style) */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .card { display: flex; flex-direction: column; }
+    .card-img {
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background: var(--bg-sub);
+      margin-bottom: 14px;
+      position: relative;
+    }
+    .card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+    .card:hover .card-img img { transform: scale(1.03); }
+    .badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: #111111;
+      color: #ffffff;
+      font-size: 10px;
+      padding: 4px 8px;
+      letter-spacing: 0.04em;
+    }
+    .card-tag { font-size: 12px; color: var(--text-muted); margin-bottom: 4px; }
+    .card-name { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+    .card-desc { font-size: 13px; color: var(--text-muted); margin-bottom: 10px; line-height: 1.5; }
+    .card-price { font-size: 14px; font-weight: 700; }
+    .card-price span { font-size: 12px; font-weight: 400; color: var(--text-muted); margin-left: 6px; }
+
+    /* Split Editorial Banner (Sizeof Fit Guide Style) */
+    .full-band {
+      background: var(--bg-sub);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 88px 24px;
+    }
+    .split {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .split-text h2 { font-size: 28px; font-weight: 600; line-height: 1.35; margin: 10px 0 18px; }
+    .split-text p { font-size: 15px; color: var(--text-muted); margin-bottom: 24px; }
+    .spec-list { border-top: 1px solid var(--border); margin-bottom: 28px; }
+    .spec-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+    }
+    .spec-item strong { font-weight: 600; }
+    .btn-dark {
+      display: inline-block;
+      background: var(--text);
+      color: #ffffff;
+      padding: 14px 28px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* Review Strip */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .review-box {
+      border: 1px solid var(--border);
+      padding: 28px;
+      background: #ffffff;
+    }
+    .review-meta { font-size: 12px; color: var(--text-muted); margin-bottom: 12px; }
+    .review-title { font-size: 15px; font-weight: 600; margin-bottom: 10px; }
+    .review-body { font-size: 13px; color: #444; line-height: 1.65; }
+
+    /* Quote Form */
+    .quote-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 48px;
+      border: 1px solid var(--border);
+      padding: 48px;
+    }
+    .form-row { margin-bottom: 16px; }
+    .form-row label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 6px; }
+    .form-row input, .form-row select, .form-row textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+    .form-row input:focus, .form-row select:focus, .form-row textarea:focus { border-color: var(--text); }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 56px 24px 80px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .footer-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 32px;
+    }
+    .footer-tel { font-size: 22px; font-weight: 700; color: var(--text); margin: 6px 0; }
+
+    @media (max-width: 960px) {
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .split, .quote-wrap, .grid-3 { grid-template-columns: 1fr; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    [서울·경기·인천 당일 방문] 기존 월패드 사진 한 장으로 배선 규격·호환 기종 5분 내 진단 — 010-8145-5425
+  </div>
+
+  <header>
+    <div class="nav-inner">
+      <a href="./index.html" class="brand-logo">
+        WALLPAD STUDIO <span>서울 경기 월패드</span>
+      </a>
+      <nav>
+        <a href="./lineup.html">LINEUP · 시공 라인업</a>
+        <a href="./compatibility.html">FIT GUIDE · 호환성 측정법</a>
+        <a href="./archive.html">ARCHIVE · 현장 아카이브</a>
+        <a href="#quote">ESTIMATE · 사진 견적</a>
+      </nav>
+      <a href="tel:01081455425" class="nav-cta">010-8145-5425</a>
+    </div>
+  </header>
+
+  <div class="hero">
+    <img src="./assets/hero.jpg" alt="거실 인테리어에 맞춘 슬림 월패드 시공 완료 모습" />
+    <div class="hero-content">
+      <div class="hero-en">Tailored to your apartment wiring & wall finish</div>
+      <h1>우리 집 배선 규격에 맞춘<br />가장 정확한 월패드·비디오폰 교체</h1>
+      <p>아무 기기나 달면 경비실 통화와 공동현관 문열림이 먹통이 됩니다. 삼성·현대·코맥스·코콤 통신 방식 정밀 진단 후 전용 마감판으로 흔적 없이 설치합니다.</p>
+      <div class="btn-group">
+        <a href="#quote" class="btn-white">사진 전송 및 정찰가 확인</a>
+        <a href="./compatibility.html" class="btn-outline-white">우리 집 호환 기종 확인하기</a>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="sec-head">
+      <div>
+        <div class="sec-title-en">BEST LINEUP</div>
+        <h2 class="sec-title">표준 교체 시공 라인업</h2>
+      </div>
+      <a href="./lineup.html" class="view-all">VIEW ALL</a>
+    </div>
+
+    <div class="grid-4">
+      <a href="./lineup.html#analog" class="card">
+        <div class="card-img">
+          <span class="badge">STANDARD</span>
+          <img src="./assets/prod-1.jpg" alt="4.3인치 아날로그 비디오폰 설치" />
+        </div>
+        <div class="card-tag">빌라 · 구축 아파트 4선식</div>
+        <div class="card-name">4.3인치 아날로그 표준 비디오폰</div>
+        <div class="card-desc">현관 초인종 영상 통화 및 세대 현관 문열림 기본형. 코맥스·코콤 호환.</div>
+        <div class="card-price">180,000원~ <span>기본 출장·설치비 포함</span></div>
+      </a>
+
+      <a href="./lineup.html#digital" class="card">
+        <div class="card-img">
+          <span class="badge">BEST</span>
+          <img src="./assets/prod-2.jpg" alt="7인치 디지털 홈네트워크 월패드" />
+        </div>
+        <div class="card-tag">공동현관 로비폰 · 경비실 연동</div>
+        <div class="card-name">7인치 디지털 홈네트워크 월패드</div>
+        <div class="card-desc">단지 주망(RS-485/디지털) 세대 ID 세팅, 경비실·로비폰 완벽 복구.</div>
+        <div class="card-price">350,000원~ <span>브랜드·통신사별 맞춤</span></div>
+      </a>
+
+      <a href="./lineup.html#brand" class="card">
+        <div class="card-img">
+          <span class="badge">OEM FIT</span>
+          <img src="./assets/prod-3.jpg" alt="삼성 현대 코맥스 코콤 1대1 정품 교체" />
+        </div>
+        <div class="card-tag">삼성 · 현대HT · 코맥스 · 코콤</div>
+        <div class="card-name">제조사별 1:1 정품 직결 교체</div>
+        <div class="card-desc">기존 매립 박스 타공 크기와 통신 프로토콜을 그대로 승계하는 정품 교체.</div>
+        <div class="card-price">견적 문의 <span>기존 모델명 확인 후 안내</span></div>
+      </a>
+
+      <a href="./lineup.html#doorlock" class="card">
+        <div class="card-img">
+          <span class="badge">OPTION</span>
+          <img src="./assets/prod-4.jpg" alt="비디오폰 도어락 무선 문열림 연동 모듈" />
+        </div>
+        <div class="card-tag">문열림 원격 제어 패키지</div>
+        <div class="card-name">비디오폰 ↔ 도어락 무선 연동</div>
+        <div class="card-desc">월패드 버튼 하나로 현관 도어락 잠금 해제. 타사 기종 간 연동 가능.</div>
+        <div class="card-price">+ 70,000원 <span>송수신기 1세트 시공 포함</span></div>
+      </a>
+    </div>
+  </section>
+
+  <div class="full-band">
+    <div class="split">
+      <div>
+        <img src="./assets/work-1.jpg" alt="월패드 배선 점검 및 전용 마감판 시공" />
+      </div>
+      <div class="split-text">
+        <div class="sec-title-en">COMPATIBILITY & FIT GUIDE</div>
+        <h2>기기 구매 전, 반드시 확인해야 할<br />우리 집 배선·타공 3가지 기준</h2>
+        <p>온라인에서 기기만 먼저 구매하셨다가 통신 프로토콜이 맞지 않거나 기존 벽면 구멍이 커서 도배를 새로 해야 하는 사례가 빈번합니다. WALLPAD STUDIO는 방문 전 사진 2장으로 모든 변수를 차단합니다.</p>
+        <div class="spec-list">
+          <div class="spec-item"><span>01. 통신 방식</span><strong>아날로그 4선식 / 디지털 RS-485 / 이더넷</strong></div>
+          <div class="spec-item"><span>02. 기존 타공 규격</span><strong>매립 복스 사이즈 맞춤 아크릴·스틸 마감판 제작</strong></div>
+          <div class="spec-item"><span>03. 부가 연동</span><strong>경비실 직통 · 1층 로비폰 · 세대 도어락 개폐기</strong></div>
+        </div>
+        <a href="./compatibility.html" class="btn-dark">자가 진단 측정법 자세히 보기</a>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="sec-head">
+      <div>
+        <div class="sec-title-en">FIELD ARCHIVE & REVIEW</div>
+        <h2 class="sec-title">실제 시공 기록</h2>
+      </div>
+      <a href="./archive.html" class="view-all">ARCHIVE ALL</a>
+    </div>
+
+    <div class="grid-3">
+      <div class="review-box">
+        <div class="review-meta">서울 구로구 신도림동 · 삼성 SHT 구형 월패드 교체</div>
+        <div class="review-title">단종된 구형 홈오토, 타공 흔적 없이 7인치 신형으로 마감</div>
+        <div class="review-body">인테리어 도배 전 기존 대형 매립함 때문에 고민이 많았는데, 전용 백플레이트로 빈틈없이 덮고 경비실과 로비폰 호출까지 한 번에 테스트해 주셨습니다.</div>
+      </div>
+      <div class="review-box">
+        <div class="review-meta">경기 구리시 인창동 · 코맥스 비디오폰 + 도어락 연동</div>
+        <div class="review-title">안방과 거실에서 손님 확인 후 바로 현관문 열어주기 해결</div>
+        <div class="review-body">기존에 배선이 끊겨 있어 포기했던 도어락 문열림 기능을 무선 송수신 모듈로 깔끔하게 살려주셨습니다. 추가금 요구 없이 처음 안내받은 정찰가 그대로 진행됐습니다.</div>
+      </div>
+      <div class="review-box">
+        <div class="review-meta">서울 양천구 목동 · 현대HT 아날로그-디지털 변환 세팅</div>
+        <div class="review-title">타 업체에서 교체 불가 판정받은 세대 복구 완료</div>
+        <div class="review-body">단지 내 특이 결선 구조라 일반 기사님들이 손을 못 대던 현장이었는데, 테스터기로 라인 하나씩 찾아내어 당일 바로 정상 작동시켜 주셨습니다.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title-en">DIRECT ESTIMATE</div>
+        <h2 class="sec-title">사진 한 장으로 정확한 교체 비용 확인</h2>
+      </div>
+    </div>
+
+    <div class="quote-wrap">
+      <div>
+        <h3 style="font-size:20px; font-weight:600; margin-bottom:14px;">문자·전화 즉시 상담</h3>
+        <p style="font-size:14px; color:var(--text-muted); margin-bottom:24px;">
+          현재 벽면에 설치된 <strong>① 월패드(비디오폰) 정면 사진</strong>과 <strong>② 현관 초인종(카메라) 사진</strong> 2장을 문자로 보내주시면 정확한 호환 모델과 설치 포함 총액을 바로 회신해 드립니다.
+        </p>
+        <div style="border-top:1px solid var(--border); padding-top:20px;">
+          <div style="font-size:12px; color:var(--text-muted);">직통 상담 및 문자 접수</div>
+          <div style="font-size:26px; font-weight:700; margin:6px 0 14px;">010-8145-5425</div>
+          <a href="sms:01081455425?body=[서울경기월패드%20견적문의]%0A지역(동):%20%0A증상/희망작업:%20" class="btn-dark">문자 앱 바로 열기</a>
+        </div>
+      </div>
+
+      <form onsubmit="sendSmsQuote(event)">
+        <div class="form-row">
+          <label>방문 지역 (시/구/동)</label>
+          <input type="text" id="q-region" placeholder="예: 서울 구로구 신도림동 / 경기 구리시 수택동" required />
+        </div>
+        <div class="form-row">
+          <label>기존 사용 브랜드 (모르시면 '확인필요')</label>
+          <select id="q-brand">
+            <option value="삼성(SHT)">삼성 (Samsung / SHT)</option>
+            <option value="현대HT(통신)">현대HT (Hyundai)</option>
+            <option value="코맥스(COMMAX)">코맥스 (COMMAX)</option>
+            <option value="코콤(KOCOM)">코콤 (KOCOM)</option>
+            <option value="경동/기타/확인필요">경동나비엔 / 기타 / 확인필요</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label>희망 작업 내용</label>
+          <textarea id="q-detail" rows="3" placeholder="예: 화면 안 나옴 교체 희망 / 도어락 문열림 연동 추가"></textarea>
+        </div>
+        <button type="submit" class="btn-dark" style="width:100%; border:none; cursor:pointer;">내용 작성 후 문자 견적 발송</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong style="color:var(--text); font-size:14px;">WALLPAD STUDIO · 서울 경기 월패드</strong>
+        <div class="footer-tel">010-8145-5425</div>
+        <div>서울 전 지역 · 구리 · 남양주 · 하남 · 부천 · 광명 · 시흥 · 인천 출장 시공</div>
+        <div style="margin-top:8px;">세금계산서 발행 가능 · 정찰제 책임 시공 · 1년 무상 A/S 보증</div>
+      </div>
+      <div style="display:flex; gap:24px; align-items:flex-start;">
+        <a href="./index.html">HOME</a>
+        <a href="./lineup.html">LINEUP</a>
+        <a href="./compatibility.html">FIT GUIDE</a>
+        <a href="./archive.html">ARCHIVE</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function sendSmsQuote(e) {
+      e.preventDefault();
+      const region = document.getElementById('q-region').value;
+      const brand = document.getElementById('q-brand').value;
+      const detail = document.getElementById('q-detail').value;
+      const msg = `[서울경기월패드 견적요청]\n지역: ${region}\n기존기종: ${brand}\n내용: ${detail}\n(기존 월패드·초인종 사진을 첨부해 주세요)`;
+      window.location.href = `sms:01081455425?body=${encodeURIComponent(msg)}`;
+    }
+  </script>
+</body>
+</html>
