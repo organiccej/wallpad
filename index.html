@@ -4,10 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WALLPAD STUDIO | 서울·경기 아파트 월패드·비디오폰 정밀 교체</title>
-  <meta name="description" content="서울·경기 전 지역 아파트·빌라 비디오폰, 월패드, 인터폰, 도어락 문열림 연동 전문. 배선 규격 진단부터 깔끔한 마감까지 정찰제 시공." />
+  <meta name="description" content="서울·경기·인천 아파트·빌라 비디오폰, 월패드, 인터폰, 도어락 문열림 연동 전문. 배선 규격 진단부터 전용 마감판 시공까지 정찰제 진행." />
   <meta name="keywords" content="월패드교체, 비디오폰설치, 인터폰교체, 코맥스비디오폰, 코콤비디오폰, 삼성월패드, 현대월패드, 도어락연동, 서울경기월패드" />
   <link rel="canonical" href="https://organiccej.github.io/wallpad/" />
   <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+  <link rel="apple-touch-icon" href="./assets/logo.svg" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
   <script type="application/ld+json">
@@ -28,9 +29,9 @@
       --text: #111111;
       --text-muted: #666666;
       --border: #e5e5e5;
-      --accent: #111111;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--bg);
@@ -42,14 +43,13 @@
     a { color: inherit; text-decoration: none; }
     img { display: block; width: 100%; height: auto; background: #efefef; }
 
-    /* Top Notice Bar (Sizeof Style) */
+    /* Top Notice Bar */
     .top-bar {
       background: #111111;
       color: #ffffff;
       font-size: 12px;
       text-align: center;
       padding: 9px 16px;
-      letter-spacing: 0;
     }
 
     /* Header */
@@ -169,9 +169,8 @@
     }
     .sec-title-en { font-size: 12px; letter-spacing: 0.1em; color: var(--text-muted); text-transform: uppercase; }
     .sec-title { font-size: 24px; font-weight: 600; margin-top: 4px; }
-    .view-all { font-size: 12px; font-weight: 600; letter-spacing: 0.05em; border-bottom: 1px solid var(--text); padding-bottom: 2px; }
 
-    /* Grid (Sizeof Best Seller Style) */
+    /* Grid */
     .grid-4 {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -203,7 +202,7 @@
     .card-price { font-size: 14px; font-weight: 700; }
     .card-price span { font-size: 12px; font-weight: 400; color: var(--text-muted); margin-left: 6px; }
 
-    /* Split Editorial Banner (Sizeof Fit Guide Style) */
+    /* Split Guide Banner */
     .full-band {
       background: var(--bg-sub);
       border-top: 1px solid var(--border);
@@ -301,13 +300,13 @@
 
   <header>
     <div class="nav-inner">
-      <a href="./index.html" class="brand-logo">
+      <a href="#" class="brand-logo">
         WALLPAD STUDIO <span>서울 경기 월패드</span>
       </a>
       <nav>
-        <a href="./lineup.html">LINEUP · 시공 라인업</a>
-        <a href="./compatibility.html">FIT GUIDE · 호환성 측정법</a>
-        <a href="./archive.html">ARCHIVE · 현장 아카이브</a>
+        <a href="#service">SERVICE · 시공 안내</a>
+        <a href="#guide">FIT GUIDE · 호환성 측정</a>
+        <a href="#archive">ARCHIVE · 시공 후기</a>
         <a href="#quote">ESTIMATE · 사진 견적</a>
       </nav>
       <a href="tel:01081455425" class="nav-cta">010-8145-5425</a>
@@ -322,22 +321,21 @@
       <p>아무 기기나 달면 경비실 통화와 공동현관 문열림이 먹통이 됩니다. 삼성·현대·코맥스·코콤 통신 방식 정밀 진단 후 전용 마감판으로 흔적 없이 설치합니다.</p>
       <div class="btn-group">
         <a href="#quote" class="btn-white">사진 전송 및 정찰가 확인</a>
-        <a href="./compatibility.html" class="btn-outline-white">우리 집 호환 기종 확인하기</a>
+        <a href="#guide" class="btn-outline-white">우리 집 호환 기준 확인</a>
       </div>
     </div>
   </div>
 
-  <section>
+  <section id="service">
     <div class="sec-head">
       <div>
-        <div class="sec-title-en">BEST LINEUP</div>
-        <h2 class="sec-title">표준 교체 시공 라인업</h2>
+        <div class="sec-title-en">STANDARD INSTALLATION</div>
+        <h2 class="sec-title">표준 교체 시공 안내</h2>
       </div>
-      <a href="./lineup.html" class="view-all">VIEW ALL</a>
     </div>
 
     <div class="grid-4">
-      <a href="./lineup.html#analog" class="card">
+      <a href="#quote" class="card">
         <div class="card-img">
           <span class="badge">STANDARD</span>
           <img src="./assets/prod-1.jpg" alt="4.3인치 아날로그 비디오폰 설치" />
@@ -348,7 +346,7 @@
         <div class="card-price">180,000원~ <span>기본 출장·설치비 포함</span></div>
       </a>
 
-      <a href="./lineup.html#digital" class="card">
+      <a href="#quote" class="card">
         <div class="card-img">
           <span class="badge">BEST</span>
           <img src="./assets/prod-2.jpg" alt="7인치 디지털 홈네트워크 월패드" />
@@ -359,7 +357,7 @@
         <div class="card-price">350,000원~ <span>브랜드·통신사별 맞춤</span></div>
       </a>
 
-      <a href="./lineup.html#brand" class="card">
+      <a href="#quote" class="card">
         <div class="card-img">
           <span class="badge">OEM FIT</span>
           <img src="./assets/prod-3.jpg" alt="삼성 현대 코맥스 코콤 1대1 정품 교체" />
@@ -370,7 +368,7 @@
         <div class="card-price">견적 문의 <span>기존 모델명 확인 후 안내</span></div>
       </a>
 
-      <a href="./lineup.html#doorlock" class="card">
+      <a href="#quote" class="card">
         <div class="card-img">
           <span class="badge">OPTION</span>
           <img src="./assets/prod-4.jpg" alt="비디오폰 도어락 무선 문열림 연동 모듈" />
@@ -383,7 +381,7 @@
     </div>
   </section>
 
-  <div class="full-band">
+  <div id="guide" class="full-band">
     <div class="split">
       <div>
         <img src="./assets/work-1.jpg" alt="월패드 배선 점검 및 전용 마감판 시공" />
@@ -391,24 +389,23 @@
       <div class="split-text">
         <div class="sec-title-en">COMPATIBILITY & FIT GUIDE</div>
         <h2>기기 구매 전, 반드시 확인해야 할<br />우리 집 배선·타공 3가지 기준</h2>
-        <p>온라인에서 기기만 먼저 구매하셨다가 통신 프로토콜이 맞지 않거나 기존 벽면 구멍이 커서 도배를 새로 해야 하는 사례가 빈번합니다. WALLPAD STUDIO는 방문 전 사진 2장으로 모든 변수를 차단합니다.</p>
+        <p>온라인에서 기기만 먼저 구매하셨다가 통신 프로토콜이 맞지 않거나 기존 벽면 구멍이 커서 도배를 새로 해야 하는 사례가 빈번합니다. 방문 전 사진 2장으로 모든 변수를 차단합니다.</p>
         <div class="spec-list">
           <div class="spec-item"><span>01. 통신 방식</span><strong>아날로그 4선식 / 디지털 RS-485 / 이더넷</strong></div>
           <div class="spec-item"><span>02. 기존 타공 규격</span><strong>매립 복스 사이즈 맞춤 아크릴·스틸 마감판 제작</strong></div>
           <div class="spec-item"><span>03. 부가 연동</span><strong>경비실 직통 · 1층 로비폰 · 세대 도어락 개폐기</strong></div>
         </div>
-        <a href="./compatibility.html" class="btn-dark">자가 진단 측정법 자세히 보기</a>
+        <a href="#quote" class="btn-dark">사진 보내고 호환 여부 확인하기</a>
       </div>
     </div>
   </div>
 
-  <section>
+  <section id="archive">
     <div class="sec-head">
       <div>
         <div class="sec-title-en">FIELD ARCHIVE & REVIEW</div>
         <h2 class="sec-title">실제 시공 기록</h2>
       </div>
-      <a href="./archive.html" class="view-all">ARCHIVE ALL</a>
     </div>
 
     <div class="grid-3">
@@ -484,10 +481,10 @@
         <div style="margin-top:8px;">세금계산서 발행 가능 · 정찰제 책임 시공 · 1년 무상 A/S 보증</div>
       </div>
       <div style="display:flex; gap:24px; align-items:flex-start;">
-        <a href="./index.html">HOME</a>
-        <a href="./lineup.html">LINEUP</a>
-        <a href="./compatibility.html">FIT GUIDE</a>
-        <a href="./archive.html">ARCHIVE</a>
+        <a href="#service">SERVICE</a>
+        <a href="#guide">FIT GUIDE</a>
+        <a href="#archive">ARCHIVE</a>
+        <a href="#quote">ESTIMATE</a>
       </div>
     </div>
   </footer>
